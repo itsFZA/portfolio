@@ -2,7 +2,7 @@
 import { ImageResponse } from "next/og";
 import { DATA } from "@/data/resume";
 
-export const runtime = "edge";
+// export const runtime = "edge";
 
 export const alt = DATA.name;
 export const size = {
@@ -10,6 +10,7 @@ export const size = {
     height: 630,
 };
 export const contentType = "image/png";
+export const dynamic = "force-static";
 
 const getFontData = async () => {
     try {
